@@ -1,0 +1,16 @@
+const cards = [
+  { n: "01", title: "Cadastre seu projeto", text: "Organize as informações do seu projeto cultural em um só lugar e mantenha seu cadastro atualizado.", link: "Área do proponente" },
+  { n: "02", title: "Encontre oportunidades", text: "Descubra editais, leis de incentivo e chamadas de patrocínio alinhadas à sua iniciativa.", link: "Explorar oportunidades" },
+  { n: "03", title: "Aproxime-se de patrocinadores", text: "Apresente seu trabalho e facilite conexões com empresas e instituições apoiadoras da cultura.", link: "Área de patrocinadores" },
+];
+export default function Home() {
+  return <main>
+    <header className="header"><a className="brand" href="#inicio"><b>A</b> acessa<span>cultura</span></a><nav><a href="#como-funciona">Como funciona</a><a href="#oportunidades">Oportunidades</a><a href="#sobre">Sobre a plataforma</a></nav><a className="login" href="#acesso">Entrar</a></header>
+    <section className="hero" id="inicio"><div className="copy"><small>✳ CULTURA, ACESSO E CONEXÃO</small><h1>A cultura merece acesso. <em>Seu projeto merece oportunidade.</em></h1><p>Uma plataforma para aproximar projetos culturais, oportunidades de financiamento e patrocinadores — tornando os caminhos da cultura mais acessíveis.</p><div className="actions"><a className="primary" href="#como-funciona">Conheça a plataforma ↗</a><a className="more" href="#sobre">Saiba mais →</a></div><label>✳ Um espaço para fortalecer quem faz cultura.</label></div><div className="art" aria-label="Composição gráfica abstrata em verde e amarelo"><div className="sun"></div><div className="orbit"></div><div className="artword">CULTURA<br/><b>PARA TODOS</b></div><div className="sticker top">IDEIAS<strong>que<br/>movem</strong></div><div className="sticker bottom">ACESSO<strong>que<br/>transforma</strong></div></div></section>
+    <section className="intro" id="sobre"><small>UM ECOSSISTEMA PARA A CULTURA</small><h2>Da ideia à realização, <span>mais acesso em cada etapa.</span></h2></section>
+    <section className="cards" id="como-funciona">{cards.map(c=><article key={c.n}><small>{c.n}</small><div><h3>{c.title}</h3><p>{c.text}</p><a href="#acesso">{c.link} ↗</a></div></article>)}</section>
+    <section className="opps" id="oportunidades"><small>UM LUGAR, MUITAS POSSIBILIDADES</small><h2>Conexões que fazem a cultura acontecer.</h2><div className="columns"><div><small>01</small><h3>Projetos culturais</h3><p>Um cadastro organizado para apresentar sua iniciativa.</p></div><div><small>02</small><h3>Oportunidades</h3><p>Editais e chamadas reunidos em um só ambiente.</p></div><div><small>03</small><h3>Conexões</h3><p>Mais caminhos entre cultura, investimento e sociedade.</p></div></div></section>
+    <section className="closing" id="acesso"><small>ACESSA CULTURA</small><h2>Mais acesso para quem faz. Mais cultura para todos.</h2><p>Estamos construindo um ambiente para aproximar iniciativas culturais e oportunidades.</p><a className="primary dark" href="#inicio">Acompanhe a plataforma ↗</a></section>
+    <footer><a className="brand" href="#inicio"><b>A</b> acessa<span>cultura</span></a><p>Conectando cultura, acesso e oportunidades.</p><small>© {new Date().getFullYear()} Acessa Cultura</small></footer>
+  </main>;
+}
